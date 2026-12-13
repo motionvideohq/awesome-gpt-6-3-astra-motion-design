@@ -1,8 +1,8 @@
 # Alpine lake oil painting stroke-by-stroke timelapse
 
-A GPT-6.3 Astra motion design video by [@MrTacticalX](https://x.com/MrTacticalX). [Original post](https://x.com/MrTacticalX/status/2131520787115049238) · [Watch on MotionVideo](https://motionvideo.xyz/videos/mrtacticalx-3eaa28?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
+A GPT-6.3 Astra motion design video by [@MrTacticalX](https://x.com/MrTacticalX). [Original post](https://x.com/MrTacticalX/status/2131520787115049238) · [Watch on MotionVideo](https://motionvideo.xyz/videos/mrtacticalx-3eaa28?utm_source=github&utm_medium=readme&utm_campaign=.)
 
-[![Alpine lake oil painting stroke-by-stroke timelapse](https://assets.motionvideo.xyz/motion/mrtacticalx-3eaa28/poster-971761259b.jpg)](https://motionvideo.xyz/videos/mrtacticalx-3eaa28?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
+[![Alpine lake oil painting stroke-by-stroke timelapse](https://assets.motionvideo.xyz/motion/mrtacticalx-3eaa28/poster-971761259b.jpg)](https://motionvideo.xyz/videos/mrtacticalx-3eaa28?utm_source=github&utm_medium=readme&utm_campaign=.)
 
 - **Creator:** [@MrTacticalX](https://x.com/MrTacticalX)
 - **Model:** GPT-6.3 Astra
@@ -47,4 +47,4 @@ Before the final
 Look at the painting at full size and at the progress frames yourself. Keep improving the brush engine and the painting until you'd be proud to hang it.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)

@@ -1,8 +1,8 @@
 # World War I trench first-person short
 
-A GPT-6.3 Astra motion design video by [@remoteugur](https://x.com/remoteugur). [Original post](https://x.com/remoteugur/status/2131566944507576620) · [Watch on MotionVideo](https://motionvideo.xyz/videos/remoteugur-dc3044?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
+A GPT-6.3 Astra motion design video by [@remoteugur](https://x.com/remoteugur). [Original post](https://x.com/remoteugur/status/2131566944507576620) · [Watch on MotionVideo](https://motionvideo.xyz/videos/remoteugur-dc3044?utm_source=github&utm_medium=readme&utm_campaign=.)
 
-[![World War I trench first-person short](https://assets.motionvideo.xyz/motion/remoteugur-dc3044/poster-1e82cc8f8e.jpg)](https://motionvideo.xyz/videos/remoteugur-dc3044?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
+[![World War I trench first-person short](https://assets.motionvideo.xyz/motion/remoteugur-dc3044/poster-1e82cc8f8e.jpg)](https://motionvideo.xyz/videos/remoteugur-dc3044?utm_source=github&utm_medium=readme&utm_campaign=.)
 
 - **Creator:** [@remoteugur](https://x.com/remoteugur)
 - **Model:** GPT-6.3 Astra
@@ -29,4 +29,4 @@ Sound design (WebAudio, synthesized): wind and distant battle bed, rifle shots w
 Deliver: a single folder with index.html (open with a local server), deterministic timeline (same result every run, seeded randomness) so it can be screen-recorded, and a way to start the sequence from the beginning (auto-start on load plus R to restart). Record it to a 1920x1080 60 fps video with its audio if your environment allows; if not, make sure it plays correctly so it can be recorded.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)

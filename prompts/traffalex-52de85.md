@@ -1,8 +1,8 @@
 # Sunslice Cove tropical beach diorama
 
-A GPT-6.3 Astra motion design video by [@TraffAlex](https://x.com/TraffAlex). [Original post](https://x.com/TraffAlex/status/2131831711222710641) · [Watch on MotionVideo](https://motionvideo.xyz/videos/traffalex-52de85?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@TraffAlex](https://x.com/TraffAlex). [Original post](https://x.com/TraffAlex/status/2131831711222710641) · [Watch on MotionVideo](https://motionvideo.xyz/videos/traffalex-52de85?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Sunslice Cove tropical beach diorama](https://assets.motionvideo.xyz/motion/traffalex-52de85/poster-49e3db7752.jpg)](https://motionvideo.xyz/videos/traffalex-52de85?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Sunslice Cove tropical beach diorama](https://assets.motionvideo.xyz/motion/traffalex-52de85/poster-49e3db7752.jpg)](https://motionvideo.xyz/videos/traffalex-52de85?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@TraffAlex](https://x.com/TraffAlex)
 - **Model:** GPT-6.3 Astra
@@ -51,4 +51,4 @@ CODE REQUIREMENTS
 The memorable frame: look through the sunlit green curl to the little yellow boat rocking in still water beyond it. Across the sand, the scarlet tower casts a long striped shadow and a handful of friends turn their skewers over the fire. Keep the foreground spacious, the shoreline lively and the whole cove visible at once.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

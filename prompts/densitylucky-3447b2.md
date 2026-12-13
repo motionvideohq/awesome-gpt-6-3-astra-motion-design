@@ -1,8 +1,8 @@
 # WebGPU Dyson sphere construction cinematic
 
-A GPT-6.3 Astra motion design video by [@Densitylucky](https://x.com/Densitylucky). [Original post](https://x.com/Densitylucky/status/2131502013624229932) · [Watch on MotionVideo](https://motionvideo.xyz/videos/densitylucky-3447b2?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@Densitylucky](https://x.com/Densitylucky). [Original post](https://x.com/Densitylucky/status/2131502013624229932) · [Watch on MotionVideo](https://motionvideo.xyz/videos/densitylucky-3447b2?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![WebGPU Dyson sphere construction cinematic](https://assets.motionvideo.xyz/motion/densitylucky-3447b2/poster-0f8239347c.jpg)](https://motionvideo.xyz/videos/densitylucky-3447b2?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![WebGPU Dyson sphere construction cinematic](https://assets.motionvideo.xyz/motion/densitylucky-3447b2/poster-0f8239347c.jpg)](https://motionvideo.xyz/videos/densitylucky-3447b2?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@Densitylucky](https://x.com/Densitylucky)
 - **Model:** GPT-6.3 Astra
@@ -53,4 +53,4 @@ A GPT-6.3 Astra motion design video by [@Densitylucky](https://x.com/Densityluck
   3. 仅捕获 `<canvas>` 画面，所有 HTML 控栏与红色录制计时点（`● REC 00:08`）均**不会被录进成片**，停止后自动触发下载（如 `dyson-swarm-webgpu-60fps.webm`）。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

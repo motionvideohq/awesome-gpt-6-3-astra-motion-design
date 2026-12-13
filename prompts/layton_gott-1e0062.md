@@ -1,8 +1,8 @@
 # White House Blender architectural film
 
-A GPT-6.3 Astra motion design video by [@Layton_Gott](https://x.com/Layton_Gott). [Original post](https://x.com/Layton_Gott/status/2131790647367786527) · [Watch on MotionVideo](https://motionvideo.xyz/videos/layton_gott-1e0062?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@Layton_Gott](https://x.com/Layton_Gott). [Original post](https://x.com/Layton_Gott/status/2131790647367786527) · [Watch on MotionVideo](https://motionvideo.xyz/videos/layton_gott-1e0062?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![White House Blender architectural film](https://assets.motionvideo.xyz/motion/layton-gott-1e0062/poster-153336d184.jpg)](https://motionvideo.xyz/videos/layton_gott-1e0062?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![White House Blender architectural film](https://assets.motionvideo.xyz/motion/layton-gott-1e0062/poster-153336d184.jpg)](https://motionvideo.xyz/videos/layton_gott-1e0062?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@Layton_Gott](https://x.com/Layton_Gott)
 - **Model:** GPT-6.3 Astra
@@ -36,4 +36,4 @@ Deliver a polished cinematic video, high-resolution stills, the editable Blender
 Work independently from research through final production. Do not stop after creating a plan or preliminary prototype. Continue iterating until the result meets a professional architectural visualization quality standard or the approved compute budget is exhausted.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

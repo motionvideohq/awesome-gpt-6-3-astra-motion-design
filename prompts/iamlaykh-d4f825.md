@@ -1,8 +1,8 @@
 # Spotify launch film
 
-A GPT-6.3 Astra motion design video by [@IamLaykh](https://x.com/IamLaykh). [Original post](https://x.com/IamLaykh/status/2131763380536897860) · [Watch on MotionVideo](https://motionvideo.xyz/videos/iamlaykh-d4f825?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@IamLaykh](https://x.com/IamLaykh). [Original post](https://x.com/IamLaykh/status/2131763380536897860) · [Watch on MotionVideo](https://motionvideo.xyz/videos/iamlaykh-d4f825?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Spotify launch film](https://assets.motionvideo.xyz/motion/iamlaykh-d4f825/poster-7ddcc450b3.jpg)](https://motionvideo.xyz/videos/iamlaykh-d4f825?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Spotify launch film](https://assets.motionvideo.xyz/motion/iamlaykh-d4f825/poster-7ddcc450b3.jpg)](https://motionvideo.xyz/videos/iamlaykh-d4f825?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@IamLaykh](https://x.com/IamLaykh)
 - **Model:** GPT-6.3 Astra
@@ -30,4 +30,4 @@ AUDIO: 120 BPM groove, beat-synced cuts and custom SFX.
 OUTPUT: Render the final film yourself as a 30-second 1920x1080 MP4 (H.264, 30fps, with the audio track) and give me the MP4 as a downloadable file. Make no mistakes.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

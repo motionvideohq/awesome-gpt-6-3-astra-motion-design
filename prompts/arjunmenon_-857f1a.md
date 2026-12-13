@@ -1,8 +1,8 @@
 # Personalized GPT-6.3 Astra cinematic introduction film
 
-A GPT-6.3 Astra motion design video by [@arjunmenon_](https://x.com/arjunmenon_). [Original post](https://x.com/arjunmenon_/status/2131822809127276979) · [Watch on MotionVideo](https://motionvideo.xyz/videos/arjunmenon_-857f1a?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@arjunmenon_](https://x.com/arjunmenon_). [Original post](https://x.com/arjunmenon_/status/2131822809127276979) · [Watch on MotionVideo](https://motionvideo.xyz/videos/arjunmenon_-857f1a?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Personalized GPT-6.3 Astra cinematic introduction film](https://assets.motionvideo.xyz/motion/arjunmenon-857f1a/poster-0e8c832697.jpg)](https://motionvideo.xyz/videos/arjunmenon_-857f1a?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Personalized GPT-6.3 Astra cinematic introduction film](https://assets.motionvideo.xyz/motion/arjunmenon-857f1a/poster-0e8c832697.jpg)](https://motionvideo.xyz/videos/arjunmenon_-857f1a?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@arjunmenon_](https://x.com/arjunmenon_)
 - **Model:** GPT-6.3 Astra
@@ -23,4 +23,4 @@ Do not use ImageGen, skills, or past chats. No on-screen text except "GPT-6.3 As
 You have complete creative freedom and can use multiple agents. Surprise me.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

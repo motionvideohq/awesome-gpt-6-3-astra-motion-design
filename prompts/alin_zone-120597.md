@@ -1,8 +1,8 @@
 # Anime-style sea train Blender short
 
-A GPT-6.3 Astra motion design video by [@alin_zone](https://x.com/alin_zone). [Original post](https://x.com/alin_zone/status/2131582405899419696) · [Watch on MotionVideo](https://motionvideo.xyz/videos/alin_zone-120597?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@alin_zone](https://x.com/alin_zone). [Original post](https://x.com/alin_zone/status/2131582405899419696) · [Watch on MotionVideo](https://motionvideo.xyz/videos/alin_zone-120597?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Anime-style sea train Blender short](https://assets.motionvideo.xyz/motion/alin-zone-120597/poster-c326daba89.jpg)](https://motionvideo.xyz/videos/alin_zone-120597?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Anime-style sea train Blender short](https://assets.motionvideo.xyz/motion/alin-zone-120597/poster-c326daba89.jpg)](https://motionvideo.xyz/videos/alin_zone-120597?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@alin_zone](https://x.com/alin_zone)
 - **Model:** GPT-6.3 Astra
@@ -99,4 +99,4 @@ A GPT-6.3 Astra motion design video by [@alin_zone](https://x.com/alin_zone). [O
 最终交付完整的 Blender 工程、所有关联素材与纹理、可编辑的动画及摄影机轨道、最终 4K 视频、精选电影级关键帧壁纸，以及每轮迭代的关键改进记录。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

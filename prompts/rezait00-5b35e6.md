@@ -1,8 +1,8 @@
 # World slices XXL miniature film
 
-A GPT-6.3 Astra motion design video by [@RezAIT00](https://x.com/RezAIT00). [Original post](https://x.com/RezAIT00/status/2131765093293576291) · [Watch on MotionVideo](https://motionvideo.xyz/videos/rezait00-5b35e6?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@RezAIT00](https://x.com/RezAIT00). [Original post](https://x.com/RezAIT00/status/2131765093293576291) · [Watch on MotionVideo](https://motionvideo.xyz/videos/rezait00-5b35e6?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![World slices XXL miniature film](https://assets.motionvideo.xyz/motion/rezait00-5b35e6/poster-97ec6a928f.jpg)](https://motionvideo.xyz/videos/rezait00-5b35e6?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![World slices XXL miniature film](https://assets.motionvideo.xyz/motion/rezait00-5b35e6/poster-97ec6a928f.jpg)](https://motionvideo.xyz/videos/rezait00-5b35e6?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@RezAIT00](https://x.com/RezAIT00)
 - **Model:** GPT-6.3 Astra
@@ -23,4 +23,4 @@ Act on the team request immediately. Split work with multiple concurrent impleme
 Brazil is the first integrated visual proof. Build the full Copacabana coast, shoot the matched view at 1920x1080, the six-second action and the reverse street. While it’s being made other agents can implement independent work. Compare actual renders against the original, fix weaknesses and repeat. Repeat matched comparisons for all eight original countries, with real depth, texture, life and grounded actions, and give each reverse country its own geography, landmark, neighbourhood and interior. Bring in a fresh xhigh Fast visual reviewer for candid matched-frame critique once integrated, correct defects before full capture. Preserve reference comparisons in a separate review folder. Maintain a short progress file with assignments, agent settings, paths to proofs, criticism and remaining work for resumability. Do not stop at a prototype, the first proof, dispatch of workers, or encoding checks. Finish the full corrected brief, including an offline explorable HTML, wide 192s and native vertical 24s films with synthesized sound, stills, verification, and candid visual comparison. Report the strongest and weakest matched views with absolute file paths, actual team makeup and any limitations. Do not claim a win based on size, code, timing or resolution.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

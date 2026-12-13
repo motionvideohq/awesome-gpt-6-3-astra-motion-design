@@ -1,8 +1,8 @@
 # Sailing ship through a night storm
 
-A GPT-6.3 Astra motion design video by [@nayuengin](https://x.com/nayuengin). [Original post](https://x.com/nayuengin/status/2131482349670166902) · [Watch on MotionVideo](https://motionvideo.xyz/videos/nayuengin-68ef0b?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@nayuengin](https://x.com/nayuengin). [Original post](https://x.com/nayuengin/status/2131482349670166902) · [Watch on MotionVideo](https://motionvideo.xyz/videos/nayuengin-68ef0b?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Sailing ship through a night storm](https://assets.motionvideo.xyz/motion/nayuengin-68ef0b/poster-80f03f9966.jpg)](https://motionvideo.xyz/videos/nayuengin-68ef0b?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Sailing ship through a night storm](https://assets.motionvideo.xyz/motion/nayuengin-68ef0b/poster-80f03f9966.jpg)](https://motionvideo.xyz/videos/nayuengin-68ef0b?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@nayuengin](https://x.com/nayuengin)
 - **Model:** GPT-6.3 Astra
@@ -23,4 +23,4 @@ A GPT-6.3 Astra motion design video by [@nayuengin](https://x.com/nayuengin). [O
 Canvas か WebGL で、反射・グロー・奥行きのあるパーティクル・カメラワークまで作り込むこと。60fps を目標にすること。長さは約50秒、ループさせずに終わること。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

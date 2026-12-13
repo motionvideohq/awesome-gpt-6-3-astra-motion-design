@@ -1,8 +1,8 @@
 # Misty valley glass greenhouse drone flythrough
 
-A GPT-6.3 Astra motion design video by [@su_nagomi](https://x.com/su_nagomi). [Original post](https://x.com/su_nagomi/status/2131946760885162256) · [Watch on MotionVideo](https://motionvideo.xyz/videos/su_nagomi-a16f6c?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@su_nagomi](https://x.com/su_nagomi). [Original post](https://x.com/su_nagomi/status/2131946760885162256) · [Watch on MotionVideo](https://motionvideo.xyz/videos/su_nagomi-a16f6c?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Misty valley glass greenhouse drone flythrough](https://assets.motionvideo.xyz/motion/su-nagomi-a16f6c/poster-f187e020dd.jpg)](https://motionvideo.xyz/videos/su_nagomi-a16f6c?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Misty valley glass greenhouse drone flythrough](https://assets.motionvideo.xyz/motion/su-nagomi-a16f6c/poster-f187e020dd.jpg)](https://motionvideo.xyz/videos/su_nagomi-a16f6c?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@su_nagomi](https://x.com/su_nagomi)
 - **Model:** GPT-6.3 Astra
@@ -58,4 +58,4 @@ Three.js、WebGL、GLSL、Python、FFmpegのみを使い、外部素材（画像
 まずは実行環境と処理性能の確認から始めてください。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

@@ -1,8 +1,8 @@
 # White dragon mountaintop encounter short
 
-A GPT-6.3 Astra motion design video by [@Untethered_X](https://x.com/Untethered_X). [Original post](https://x.com/Untethered_X/status/2131727793323168154) · [Watch on MotionVideo](https://motionvideo.xyz/videos/untethered_x-7e363d?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@Untethered_X](https://x.com/Untethered_X). [Original post](https://x.com/Untethered_X/status/2131727793323168154) · [Watch on MotionVideo](https://motionvideo.xyz/videos/untethered_x-7e363d?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![White dragon mountaintop encounter short](https://assets.motionvideo.xyz/motion/untethered-x-7e363d/poster-8a3e7c3ae9.jpg)](https://motionvideo.xyz/videos/untethered_x-7e363d?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![White dragon mountaintop encounter short](https://assets.motionvideo.xyz/motion/untethered-x-7e363d/poster-8a3e7c3ae9.jpg)](https://motionvideo.xyz/videos/untethered_x-7e363d?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@Untethered_X](https://x.com/Untethered_X)
 - **Model:** GPT-6.3 Astra
@@ -27,4 +27,4 @@ A GPT-6.3 Astra motion design video by [@Untethered_X](https://x.com/Untethered_
 在当前本地项目的独立作品目录内交付源码、必要依赖、运行说明和成片。完成本次制作与必要自检后停止，说明未测项。不自动分派、监控、追加版本或上传。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

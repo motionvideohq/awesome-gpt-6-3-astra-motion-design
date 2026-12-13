@@ -1,8 +1,8 @@
 # Trump third-term satire cinematic
 
-A GPT-6.3 Astra motion design video by [@SilverleafTech](https://x.com/SilverleafTech). [Original post](https://x.com/SilverleafTech/status/2131586241925988629) · [Watch on MotionVideo](https://motionvideo.xyz/videos/silverleaftech-ee50d1?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@SilverleafTech](https://x.com/SilverleafTech). [Original post](https://x.com/SilverleafTech/status/2131586241925988629) · [Watch on MotionVideo](https://motionvideo.xyz/videos/silverleaftech-ee50d1?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Trump third-term satire cinematic](https://assets.motionvideo.xyz/motion/silverleaftech-ee50d1/poster-8abf6e11a8.jpg)](https://motionvideo.xyz/videos/silverleaftech-ee50d1?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Trump third-term satire cinematic](https://assets.motionvideo.xyz/motion/silverleaftech-ee50d1/poster-8abf6e11a8.jpg)](https://motionvideo.xyz/videos/silverleaftech-ee50d1?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@SilverleafTech](https://x.com/SilverleafTech)
 - **Model:** GPT-6.3 Astra
@@ -19,4 +19,4 @@ Do not use ImageGen, skills, or past chats. No on-screen text except “Trump 20
 You have complete creative freedom and can use multiple agents. Surprise me.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

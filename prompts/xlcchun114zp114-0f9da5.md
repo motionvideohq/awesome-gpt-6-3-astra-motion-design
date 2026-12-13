@@ -1,8 +1,8 @@
 # Birth of a cloud children's science animation
 
-A GPT-6.3 Astra motion design video by [@xlcchun114zp114](https://x.com/xlcchun114zp114). [Original post](https://x.com/xlcchun114zp114/status/2131687729834647844) · [Watch on MotionVideo](https://motionvideo.xyz/videos/xlcchun114zp114-0f9da5?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@xlcchun114zp114](https://x.com/xlcchun114zp114). [Original post](https://x.com/xlcchun114zp114/status/2131687729834647844) · [Watch on MotionVideo](https://motionvideo.xyz/videos/xlcchun114zp114-0f9da5?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Birth of a cloud children's science animation](https://assets.motionvideo.xyz/motion/xlcchun114zp114-0f9da5/poster-1da0d6a520.jpg)](https://motionvideo.xyz/videos/xlcchun114zp114-0f9da5?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Birth of a cloud children's science animation](https://assets.motionvideo.xyz/motion/xlcchun114zp114-0f9da5/poster-1da0d6a520.jpg)](https://motionvideo.xyz/videos/xlcchun114zp114-0f9da5?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@xlcchun114zp114](https://x.com/xlcchun114zp114)
 - **Model:** GPT-6.3 Astra
@@ -36,4 +36,4 @@ A GPT-6.3 Astra motion design video by [@xlcchun114zp114](https://x.com/xlcchun1
 交付原生 3840×2160、16:9、30fps、60 秒的 MP4，以及完整 Blender 工程、无损 4K 关键帧、可复用的绑定角色、五种独立云模型、原创音轨、生成与渲染脚本。请实际完成制作和渲染，并验证成片规格及工程可用性。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

@@ -1,8 +1,8 @@
 # Five-clawed golden dragon cliffside encounter
 
-A GPT-6.3 Astra motion design video by [@RJasonHA](https://x.com/RJasonHA). [Original post](https://x.com/RJasonHA/status/2131694835124093132) · [Watch on MotionVideo](https://motionvideo.xyz/videos/rjasonha-833795?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@RJasonHA](https://x.com/RJasonHA). [Original post](https://x.com/RJasonHA/status/2131694835124093132) · [Watch on MotionVideo](https://motionvideo.xyz/videos/rjasonha-833795?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Five-clawed golden dragon cliffside encounter](https://assets.motionvideo.xyz/motion/rjasonha-833795/poster-0d1091af4a.jpg)](https://motionvideo.xyz/videos/rjasonha-833795?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Five-clawed golden dragon cliffside encounter](https://assets.motionvideo.xyz/motion/rjasonha-833795/poster-0d1091af4a.jpg)](https://motionvideo.xyz/videos/rjasonha-833795?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@RJasonHA](https://x.com/RJasonHA)
 - **Model:** GPT-6.3 Astra
@@ -39,4 +39,4 @@ A GPT-6.3 Astra motion design video by [@RJasonHA](https://x.com/RJasonHA). [Ori
 - **确定性时间轴与盲审自检**：单一时钟 `t ∈ [0, 15.0]`（支持 `?t=` 跳帧与 `←/→` 步进），纯净无弹窗直出。交付前先列 5 大假 CG 反例，跑完后站在**只看全尺寸原图不看代码**的盲审视角检查 `t=1s`（五爪破雾）、`t=6s`（惯性回眸）、`t=11.5s`（破云金芒）、`t=14.5s`（极近吐息）及连续相邻全尺寸帧（绝不靠缩略拼图或静帧吹丝滑），修掉塑料金/穿模/假平移缺陷后诚实汇报最弱处与未测项。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

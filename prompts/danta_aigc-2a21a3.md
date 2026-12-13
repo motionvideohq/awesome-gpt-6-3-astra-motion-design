@@ -1,8 +1,8 @@
 # Personal brand intro video
 
-A GPT-6.3 Astra motion design video by [@danta_aigc](https://x.com/danta_aigc). [Original post](https://x.com/danta_aigc/status/2131653890072580312) · [Watch on MotionVideo](https://motionvideo.xyz/videos/danta_aigc-2a21a3?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@danta_aigc](https://x.com/danta_aigc). [Original post](https://x.com/danta_aigc/status/2131653890072580312) · [Watch on MotionVideo](https://motionvideo.xyz/videos/danta_aigc-2a21a3?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Personal brand intro video](https://assets.motionvideo.xyz/motion/danta-aigc-2a21a3/poster-1040b3303a.jpg)](https://motionvideo.xyz/videos/danta_aigc-2a21a3?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Personal brand intro video](https://assets.motionvideo.xyz/motion/danta-aigc-2a21a3/poster-1040b3303a.jpg)](https://motionvideo.xyz/videos/danta_aigc-2a21a3?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@danta_aigc](https://x.com/danta_aigc)
 - **Model:** GPT-6.3 Astra
@@ -22,4 +22,4 @@ Prompt 2: 我觉得这个开头不是很好，我想做的是一个个人介绍�
 Prompt 3: 好 你按这个做吧
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

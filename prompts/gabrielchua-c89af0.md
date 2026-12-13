@@ -1,8 +1,8 @@
 # Single-shot cinematic self-introduction film
 
-A GPT-6.3 Astra motion design video by [@gabrielchua](https://x.com/gabrielchua). [Original post](https://x.com/gabrielchua/status/2131510090822029437) · [Watch on MotionVideo](https://motionvideo.xyz/videos/gabrielchua-c89af0?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@gabrielchua](https://x.com/gabrielchua). [Original post](https://x.com/gabrielchua/status/2131510090822029437) · [Watch on MotionVideo](https://motionvideo.xyz/videos/gabrielchua-c89af0?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Single-shot cinematic self-introduction film](https://assets.motionvideo.xyz/motion/gabrielchua-c89af0/poster-ae92a8195c.jpg)](https://motionvideo.xyz/videos/gabrielchua-c89af0?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Single-shot cinematic self-introduction film](https://assets.motionvideo.xyz/motion/gabrielchua-c89af0/poster-ae92a8195c.jpg)](https://motionvideo.xyz/videos/gabrielchua-c89af0?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@gabrielchua](https://x.com/gabrielchua)
 - **Model:** GPT-6.3 Astra
@@ -22,4 +22,4 @@ Do not use ImageGen, skills, or past chats. No on-screen text except “GPT-6.3 
 You have complete creative freedom and can use multiple agents. Surprise me.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

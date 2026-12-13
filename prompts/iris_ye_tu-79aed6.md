@@ -1,8 +1,8 @@
 # Thousand Li of Rivers and Mountains Blender flythrough
 
-A GPT-6.3 Astra motion design video by [@iris_ye_tu](https://x.com/iris_ye_tu). [Original post](https://x.com/iris_ye_tu/status/2131965025581728079) · [Watch on MotionVideo](https://motionvideo.xyz/videos/iris_ye_tu-79aed6?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@iris_ye_tu](https://x.com/iris_ye_tu). [Original post](https://x.com/iris_ye_tu/status/2131965025581728079) · [Watch on MotionVideo](https://motionvideo.xyz/videos/iris_ye_tu-79aed6?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Thousand Li of Rivers and Mountains Blender flythrough](https://assets.motionvideo.xyz/motion/iris-ye-tu-79aed6/poster-c2e1dd4a59.jpg)](https://motionvideo.xyz/videos/iris_ye_tu-79aed6?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Thousand Li of Rivers and Mountains Blender flythrough](https://assets.motionvideo.xyz/motion/iris-ye-tu-79aed6/poster-c2e1dd4a59.jpg)](https://motionvideo.xyz/videos/iris_ye_tu-79aed6?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@iris_ye_tu](https://x.com/iris_ye_tu)
 - **Model:** GPT-6.3 Astra
@@ -26,4 +26,4 @@ Use persistent execution and multiple sub-agents to research, model, render, cri
 Deliver the complete Blender project, the final 4K video, and key iteration notes.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

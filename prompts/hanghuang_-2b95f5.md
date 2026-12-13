@@ -1,8 +1,8 @@
 # Cyberpunk Tokyo night street Blender short
 
-A GPT-6.3 Astra motion design video by [@hanghuang_](https://x.com/hanghuang_). [Original post](https://x.com/hanghuang_/status/2131908578323898529) · [Watch on MotionVideo](https://motionvideo.xyz/videos/hanghuang_-2b95f5?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@hanghuang_](https://x.com/hanghuang_). [Original post](https://x.com/hanghuang_/status/2131908578323898529) · [Watch on MotionVideo](https://motionvideo.xyz/videos/hanghuang_-2b95f5?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Cyberpunk Tokyo night street Blender short](https://assets.motionvideo.xyz/motion/hanghuang-2b95f5/poster-9c6cbac4f6.jpg)](https://motionvideo.xyz/videos/hanghuang_-2b95f5?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Cyberpunk Tokyo night street Blender short](https://assets.motionvideo.xyz/motion/hanghuang-2b95f5/poster-9c6cbac4f6.jpg)](https://motionvideo.xyz/videos/hanghuang_-2b95f5?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@hanghuang_](https://x.com/hanghuang_)
 - **Model:** GPT-6.3 Astra
@@ -23,4 +23,4 @@ You can take 60 minutes on this, no problem at all — it's not urgent and I pre
 Think big and push to a 95/100 Cyberpunk 2077 Path Tracing / feature-film quality masterpiece.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

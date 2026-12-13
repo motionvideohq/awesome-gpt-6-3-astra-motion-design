@@ -1,8 +1,8 @@
 # Photoreal lakeside sunset film rendered in C++ and Metal
 
-A GPT-6.3 Astra motion design video by [@onofumi_AI](https://x.com/onofumi_AI). [Original post](https://x.com/onofumi_AI/status/2131894163415421082) · [Watch on MotionVideo](https://motionvideo.xyz/videos/onofumi_ai-91b338?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@onofumi_AI](https://x.com/onofumi_AI). [Original post](https://x.com/onofumi_AI/status/2131894163415421082) · [Watch on MotionVideo](https://motionvideo.xyz/videos/onofumi_ai-91b338?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Photoreal lakeside sunset film rendered in C++ and Metal](https://assets.motionvideo.xyz/motion/onofumi-ai-91b338/poster-0e3fcb21e7.jpg)](https://motionvideo.xyz/videos/onofumi_ai-91b338?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Photoreal lakeside sunset film rendered in C++ and Metal](https://assets.motionvideo.xyz/motion/onofumi-ai-91b338/poster-0e3fcb21e7.jpg)](https://motionvideo.xyz/videos/onofumi_ai-91b338?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@onofumi_AI](https://x.com/onofumi_AI)
 - **Model:** GPT-6.3 Astra
@@ -102,4 +102,4 @@ PCの性能に応じて内部描画設定を最適化してください。
 技術的な判断はあなたに任せます。必要な確認を除き、自律的に制作を進めてください。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

@@ -1,8 +1,8 @@
 # Brushstroke portrait painting timelapse
 
-A GPT-6.3 Astra motion design video by [@Rieizo](https://x.com/Rieizo). [Original post](https://x.com/Rieizo/status/2131702208576237673) · [Watch on MotionVideo](https://motionvideo.xyz/videos/rieizo-8ecf8e?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@Rieizo](https://x.com/Rieizo). [Original post](https://x.com/Rieizo/status/2131702208576237673) · [Watch on MotionVideo](https://motionvideo.xyz/videos/rieizo-8ecf8e?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Brushstroke portrait painting timelapse](https://assets.motionvideo.xyz/motion/rieizo-8ecf8e/poster-57115b0571.jpg)](https://motionvideo.xyz/videos/rieizo-8ecf8e?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Brushstroke portrait painting timelapse](https://assets.motionvideo.xyz/motion/rieizo-8ecf8e/poster-57115b0571.jpg)](https://motionvideo.xyz/videos/rieizo-8ecf8e?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@Rieizo](https://x.com/Rieizo)
 - **Model:** GPT-6.3 Astra
@@ -23,4 +23,4 @@ A GPT-6.3 Astra motion design video by [@Rieizo](https://x.com/Rieizo). [Origina
 全ストロークを記録し、元画像がなくても白紙から同じ絵を再描画できるようにしてください。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

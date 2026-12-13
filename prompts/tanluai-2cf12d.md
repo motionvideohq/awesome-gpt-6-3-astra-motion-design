@@ -1,8 +1,8 @@
 # Canton Tower code-rendered aerial drone film
 
-A GPT-6.3 Astra motion design video by [@TanLuAI](https://x.com/TanLuAI). [Original post](https://x.com/TanLuAI/status/2131808929642594712) · [Watch on MotionVideo](https://motionvideo.xyz/videos/tanluai-2cf12d?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@TanLuAI](https://x.com/TanLuAI). [Original post](https://x.com/TanLuAI/status/2131808929642594712) · [Watch on MotionVideo](https://motionvideo.xyz/videos/tanluai-2cf12d?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Canton Tower code-rendered aerial drone film](https://assets.motionvideo.xyz/motion/tanluai-2cf12d/poster-02f9f4ddd4.jpg)](https://motionvideo.xyz/videos/tanluai-2cf12d?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Canton Tower code-rendered aerial drone film](https://assets.motionvideo.xyz/motion/tanluai-2cf12d/poster-02f9f4ddd4.jpg)](https://motionvideo.xyz/videos/tanluai-2cf12d?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@TanLuAI](https://x.com/TanLuAI)
 - **Model:** GPT-6.3 Astra
@@ -21,4 +21,4 @@ A GPT-6.3 Astra motion design video by [@TanLuAI](https://x.com/TanLuAI). [Origi
 直接执行建模和渲染，素材不足时主动寻找公开资料
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

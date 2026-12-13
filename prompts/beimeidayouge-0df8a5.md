@@ -1,8 +1,8 @@
 # Hometown city promo film
 
-A GPT-6.3 Astra motion design video by [@beimeidayouge](https://x.com/beimeidayouge). [Original post](https://x.com/beimeidayouge/status/2131938075769294885) · [Watch on MotionVideo](https://motionvideo.xyz/videos/beimeidayouge-0df8a5?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@beimeidayouge](https://x.com/beimeidayouge). [Original post](https://x.com/beimeidayouge/status/2131938075769294885) · [Watch on MotionVideo](https://motionvideo.xyz/videos/beimeidayouge-0df8a5?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Hometown city promo film](https://assets.motionvideo.xyz/motion/beimeidayouge-0df8a5/poster-10d0d9d750.jpg)](https://motionvideo.xyz/videos/beimeidayouge-0df8a5?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Hometown city promo film](https://assets.motionvideo.xyz/motion/beimeidayouge-0df8a5/poster-10d0d9d750.jpg)](https://motionvideo.xyz/videos/beimeidayouge-0df8a5?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@beimeidayouge](https://x.com/beimeidayouge)
 - **Model:** GPT-6.3 Astra
@@ -38,4 +38,4 @@ A GPT-6.3 Astra motion design video by [@beimeidayouge](https://x.com/beimeidayo
 全自动执行，直接出成片。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

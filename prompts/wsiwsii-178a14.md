@@ -1,8 +1,8 @@
 # Post-apocalyptic Beijing CBD flythrough film
 
-A GPT-6.3 Astra motion design video by [@wsiwsii](https://x.com/wsiwsii). [Original post](https://x.com/wsiwsii/status/2131988989913731563) · [Watch on MotionVideo](https://motionvideo.xyz/videos/wsiwsii-178a14?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@wsiwsii](https://x.com/wsiwsii). [Original post](https://x.com/wsiwsii/status/2131988989913731563) · [Watch on MotionVideo](https://motionvideo.xyz/videos/wsiwsii-178a14?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Post-apocalyptic Beijing CBD flythrough film](https://assets.motionvideo.xyz/motion/wsiwsii-178a14/poster-f732e9f18d.jpg)](https://motionvideo.xyz/videos/wsiwsii-178a14?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Post-apocalyptic Beijing CBD flythrough film](https://assets.motionvideo.xyz/motion/wsiwsii-178a14/poster-f732e9f18d.jpg)](https://motionvideo.xyz/videos/wsiwsii-178a14?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@wsiwsii](https://x.com/wsiwsii)
 - **Model:** GPT-6.3 Astra
@@ -29,4 +29,4 @@ A GPT-6.3 Astra motion design video by [@wsiwsii](https://x.com/wsiwsii). [Origi
 最终交付：完整的 Blender 工程文件、最终成片视频，以及每轮迭代的关键问题与改进记录。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

@@ -1,8 +1,8 @@
 # Motion-defined galloping stallion illusion
 
-A GPT-6.3 Astra motion design video by [@kloss_xyz](https://x.com/kloss_xyz). [Original post](https://x.com/kloss_xyz/status/2131917480549634217) · [Watch on MotionVideo](https://motionvideo.xyz/videos/kloss_xyz-40c62c?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@kloss_xyz](https://x.com/kloss_xyz). [Original post](https://x.com/kloss_xyz/status/2131917480549634217) · [Watch on MotionVideo](https://motionvideo.xyz/videos/kloss_xyz-40c62c?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Motion-defined galloping stallion illusion](https://assets.motionvideo.xyz/motion/kloss-xyz-40c62c/poster-09c8700ef5.jpg)](https://motionvideo.xyz/videos/kloss_xyz-40c62c?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Motion-defined galloping stallion illusion](https://assets.motionvideo.xyz/motion/kloss-xyz-40c62c/poster-09c8700ef5.jpg)](https://motionvideo.xyz/videos/kloss_xyz-40c62c?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@kloss_xyz](https://x.com/kloss_xyz)
 - **Model:** GPT-6.3 Astra
@@ -127,4 +127,4 @@ Everything else is your call.
 Execute the entire production autonomously and deliver the finished MP4. Do not stop at a concept, storyboard, explanation or implementation plan.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

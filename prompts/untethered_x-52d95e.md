@@ -1,8 +1,8 @@
 # Dune-style starship descent over brutalist desert temple
 
-A GPT-6.3 Astra motion design video by [@Untethered_X](https://x.com/Untethered_X). [Original post](https://x.com/Untethered_X/status/2131659527212966205) · [Watch on MotionVideo](https://motionvideo.xyz/videos/untethered_x-52d95e?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@Untethered_X](https://x.com/Untethered_X). [Original post](https://x.com/Untethered_X/status/2131659527212966205) · [Watch on MotionVideo](https://motionvideo.xyz/videos/untethered_x-52d95e?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Dune-style starship descent over brutalist desert temple](https://assets.motionvideo.xyz/motion/untethered-x-52d95e/poster-7fef07346b.jpg)](https://motionvideo.xyz/videos/untethered_x-52d95e?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Dune-style starship descent over brutalist desert temple](https://assets.motionvideo.xyz/motion/untethered-x-52d95e/poster-7fef07346b.jpg)](https://motionvideo.xyz/videos/untethered_x-52d95e?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@Untethered_X](https://x.com/Untethered_X)
 - **Model:** GPT-6.3 Astra
@@ -43,4 +43,4 @@ A GPT-6.3 Astra motion design video by [@Untethered_X](https://x.com/Untethered_
 - 脚本开头自动清空默认场景，确保无报错一次跑通。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

@@ -1,8 +1,8 @@
 # Unusual firearm explainer video
 
-A GPT-6.3 Astra motion design video by [@abaranche](https://x.com/abaranche). [Original post](https://x.com/abaranche/status/2131850321425289322) · [Watch on MotionVideo](https://motionvideo.xyz/videos/abaranche-7404e7?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@abaranche](https://x.com/abaranche). [Original post](https://x.com/abaranche/status/2131850321425289322) · [Watch on MotionVideo](https://motionvideo.xyz/videos/abaranche-7404e7?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Unusual firearm explainer video](https://assets.motionvideo.xyz/motion/abaranche-7404e7/poster-0c3613d65b.jpg)](https://motionvideo.xyz/videos/abaranche-7404e7?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Unusual firearm explainer video](https://assets.motionvideo.xyz/motion/abaranche-7404e7/poster-0c3613d65b.jpg)](https://motionvideo.xyz/videos/abaranche-7404e7?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@abaranche](https://x.com/abaranche)
 - **Model:** GPT-6.3 Astra
@@ -19,4 +19,4 @@ A GPT-6.3 Astra motion design video by [@abaranche](https://x.com/abaranche). [O
 YouTubeであるハイクオリティなやつみたいな感じになるといい
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

@@ -1,8 +1,8 @@
 # Santa and elves dancing in a station hall, rendered in C++
 
-A GPT-6.3 Astra motion design video by [@vcelab](https://x.com/vcelab). [Original post](https://x.com/vcelab/status/2131565754323706076) · [Watch on MotionVideo](https://motionvideo.xyz/videos/vcelab-6da29d?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@vcelab](https://x.com/vcelab). [Original post](https://x.com/vcelab/status/2131565754323706076) · [Watch on MotionVideo](https://motionvideo.xyz/videos/vcelab-6da29d?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Santa and elves dancing in a station hall, rendered in C++](https://assets.motionvideo.xyz/motion/vcelab-6da29d/poster-c55e5b484a.jpg)](https://motionvideo.xyz/videos/vcelab-6da29d?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Santa and elves dancing in a station hall, rendered in C++](https://assets.motionvideo.xyz/motion/vcelab-6da29d/poster-c55e5b484a.jpg)](https://motionvideo.xyz/videos/vcelab-6da29d?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@vcelab](https://x.com/vcelab)
 - **Model:** GPT-6.3 Astra
@@ -41,4 +41,4 @@ Working order
 Usage is limited, and the session will be cut off without warning when the budget is spent. So get a complete, rough final.mp4 for all 312 frames early (low resolution is fine), then improve it in passes and overwrite it each time it gets better. Keep src/ in a state that builds. Compare with contact sheets (reference next to render at the same frames, about 12 moments per sheet) instead of looking at single frames. Keep tool output short. Keep the final render of all frames under about 20 minutes on this machine.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

@@ -1,8 +1,8 @@
 # Pelican cycling through rainy night street
 
-A GPT-6.3 Astra motion design video by [@Densitylucky](https://x.com/Densitylucky). [Original post](https://x.com/Densitylucky/status/2131477261463462016) · [Watch on MotionVideo](https://motionvideo.xyz/videos/densitylucky-8a7f5f?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@Densitylucky](https://x.com/Densitylucky). [Original post](https://x.com/Densitylucky/status/2131477261463462016) · [Watch on MotionVideo](https://motionvideo.xyz/videos/densitylucky-8a7f5f?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Pelican cycling through rainy night street](https://assets.motionvideo.xyz/motion/densitylucky-8a7f5f/poster-d006c55072.jpg)](https://motionvideo.xyz/videos/densitylucky-8a7f5f?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Pelican cycling through rainy night street](https://assets.motionvideo.xyz/motion/densitylucky-8a7f5f/poster-d006c55072.jpg)](https://motionvideo.xyz/videos/densitylucky-8a7f5f?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@Densitylucky](https://x.com/Densitylucky)
 - **Model:** GPT-6.3 Astra
@@ -23,4 +23,4 @@ A GPT-6.3 Astra motion design video by [@Densitylucky](https://x.com/Densityluck
 - 全屏自适应画布，适配高分屏 DPR，打开页面即自动播放，不要任何按钮或多余的 UI 控件。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

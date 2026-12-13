@@ -1,8 +1,8 @@
 # WebGPU rainy-night pelican cycling particle short
 
-A GPT-6.3 Astra motion design video by [@Densitylucky](https://x.com/Densitylucky). [Original post](https://x.com/Densitylucky/status/2131481879480340545) · [Watch on MotionVideo](https://motionvideo.xyz/videos/densitylucky-173c3f?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@Densitylucky](https://x.com/Densitylucky). [Original post](https://x.com/Densitylucky/status/2131481879480340545) · [Watch on MotionVideo](https://motionvideo.xyz/videos/densitylucky-173c3f?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![WebGPU rainy-night pelican cycling particle short](https://assets.motionvideo.xyz/motion/densitylucky-173c3f/poster-50d9319f08.jpg)](https://motionvideo.xyz/videos/densitylucky-173c3f?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![WebGPU rainy-night pelican cycling particle short](https://assets.motionvideo.xyz/motion/densitylucky-173c3f/poster-50d9319f08.jpg)](https://motionvideo.xyz/videos/densitylucky-173c3f?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@Densitylucky](https://x.com/Densitylucky)
 - **Model:** GPT-6.3 Astra
@@ -44,4 +44,4 @@ WebGPU 工程健壮性要求（务必严格遵守）：
 - 使用 `depth24plus` 深度缓冲渲染 3D 鹈鹕与单车实体，粒子与车灯光锥采用关闭深度写入的加法混合（Additive Blending）与柔和圆形辉光片元，并开启 ACES 色调映射与高分屏 DPR 适配；不支持 WebGPU 的浏览器显示简洁提示。以及给我录制成视频
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

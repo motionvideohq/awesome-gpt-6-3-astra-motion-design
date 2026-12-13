@@ -1,8 +1,8 @@
 # TIDAL arts festival identity film
 
-A GPT-6.3 Astra motion design video by [@AIProductHub_CN](https://x.com/AIProductHub_CN). [Original post](https://x.com/AIProductHub_CN/status/2131593933079945247) · [Watch on MotionVideo](https://motionvideo.xyz/videos/aiproducthub_cn-e7ed59?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@AIProductHub_CN](https://x.com/AIProductHub_CN). [Original post](https://x.com/AIProductHub_CN/status/2131593933079945247) · [Watch on MotionVideo](https://motionvideo.xyz/videos/aiproducthub_cn-e7ed59?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![TIDAL arts festival identity film](https://assets.motionvideo.xyz/motion/aiproducthub-cn-e7ed59/poster-a094c81e18.jpg)](https://motionvideo.xyz/videos/aiproducthub_cn-e7ed59?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![TIDAL arts festival identity film](https://assets.motionvideo.xyz/motion/aiproducthub-cn-e7ed59/poster-a094c81e18.jpg)](https://motionvideo.xyz/videos/aiproducthub_cn-e7ed59?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@AIProductHub_CN](https://x.com/AIProductHub_CN)
 - **Model:** GPT-6.3 Astra
@@ -29,4 +29,4 @@ Allow generous negative space and visual breathing room. Apply fine film grain a
 Sound design: 96 BPM, D minor. Structure the soundtrack into four distinct movements using glass-like harmonics, deep sub-bass, and gradually intensifying ocean winds. Let the final beat dissolve into a vast, spacious reverberation.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

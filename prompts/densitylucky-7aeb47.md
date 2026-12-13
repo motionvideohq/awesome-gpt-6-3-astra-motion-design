@@ -1,8 +1,8 @@
 # Floating sky whale over mirror lake
 
-A GPT-6.3 Astra motion design video by [@Densitylucky](https://x.com/Densitylucky). [Original post](https://x.com/Densitylucky/status/2131479428744319343) · [Watch on MotionVideo](https://motionvideo.xyz/videos/densitylucky-7aeb47?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@Densitylucky](https://x.com/Densitylucky). [Original post](https://x.com/Densitylucky/status/2131479428744319343) · [Watch on MotionVideo](https://motionvideo.xyz/videos/densitylucky-7aeb47?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Floating sky whale over mirror lake](https://assets.motionvideo.xyz/motion/densitylucky-7aeb47/poster-ce42f146e7.jpg)](https://motionvideo.xyz/videos/densitylucky-7aeb47?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Floating sky whale over mirror lake](https://assets.motionvideo.xyz/motion/densitylucky-7aeb47/poster-ce42f146e7.jpg)](https://motionvideo.xyz/videos/densitylucky-7aeb47?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@Densitylucky](https://x.com/Densitylucky)
 - **Model:** GPT-6.3 Astra
@@ -45,4 +45,4 @@ A GPT-6.3 Astra motion design video by [@Densitylucky](https://x.com/Densityluck
 - 全屏自适应、高分屏抗锯齿、ACES 色调映射（Tone Mapping）与克制的辉光后期（Bloom），打开即 60fps 丝滑运行，零控制台报错。以及给我录制成视频
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

@@ -1,8 +1,8 @@
 # GPT-6.3 Astra one-shot hello world film
 
-A GPT-6.3 Astra motion design video by [@rnbrd](https://x.com/rnbrd). [Original post](https://x.com/rnbrd/status/2131969400425054260) · [Watch on MotionVideo](https://motionvideo.xyz/videos/rnbrd-a978bc?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@rnbrd](https://x.com/rnbrd). [Original post](https://x.com/rnbrd/status/2131969400425054260) · [Watch on MotionVideo](https://motionvideo.xyz/videos/rnbrd-a978bc?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![GPT-6.3 Astra one-shot hello world film](https://assets.motionvideo.xyz/motion/rnbrd-a978bc/poster-20aaa8b1df.jpg)](https://motionvideo.xyz/videos/rnbrd-a978bc?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![GPT-6.3 Astra one-shot hello world film](https://assets.motionvideo.xyz/motion/rnbrd-a978bc/poster-20aaa8b1df.jpg)](https://motionvideo.xyz/videos/rnbrd-a978bc?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@rnbrd](https://x.com/rnbrd)
 - **Model:** GPT-6.3 Astra
@@ -22,4 +22,4 @@ Do not use ImageGen, skills, or past chats. No on-screen text except “GPT-6.3 
 You have complete creative freedom and can use multiple agents. Surprise me.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

@@ -1,8 +1,8 @@
 # Krishna Vishvarupa cosmic music film
 
-A GPT-6.3 Astra motion design video by [@Curline1222](https://x.com/Curline1222). [Original post](https://x.com/Curline1222/status/2131969059394609412) · [Watch on MotionVideo](https://motionvideo.xyz/videos/curline1222-48aa69?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@Curline1222](https://x.com/Curline1222). [Original post](https://x.com/Curline1222/status/2131969059394609412) · [Watch on MotionVideo](https://motionvideo.xyz/videos/curline1222-48aa69?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Krishna Vishvarupa cosmic music film](https://assets.motionvideo.xyz/motion/curline1222-48aa69/poster-3819d3ed8a.jpg)](https://motionvideo.xyz/videos/curline1222-48aa69?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Krishna Vishvarupa cosmic music film](https://assets.motionvideo.xyz/motion/curline1222-48aa69/poster-3819d3ed8a.jpg)](https://motionvideo.xyz/videos/curline1222-48aa69?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@Curline1222](https://x.com/Curline1222)
 - **Model:** GPT-6.3 Astra
@@ -41,4 +41,4 @@ Surprise me.
 Begin immediately and continue autonomously until you have delivered the complete high-resolution film with synchronized audio and all source code.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

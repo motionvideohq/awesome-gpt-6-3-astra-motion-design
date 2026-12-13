@@ -1,8 +1,8 @@
 # Lantern and inverted wooden tower short
 
-A GPT-6.3 Astra motion design video by [@YFeng2022](https://x.com/YFeng2022). [Original post](https://x.com/YFeng2022/status/2131584262016991268) · [Watch on MotionVideo](https://motionvideo.xyz/videos/yfeng2022-8bc95b?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@YFeng2022](https://x.com/YFeng2022). [Original post](https://x.com/YFeng2022/status/2131584262016991268) · [Watch on MotionVideo](https://motionvideo.xyz/videos/yfeng2022-8bc95b?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Lantern and inverted wooden tower short](https://assets.motionvideo.xyz/motion/yfeng2022-8bc95b/poster-a31fe77ef1.jpg)](https://motionvideo.xyz/videos/yfeng2022-8bc95b?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Lantern and inverted wooden tower short](https://assets.motionvideo.xyz/motion/yfeng2022-8bc95b/poster-a31fe77ef1.jpg)](https://motionvideo.xyz/videos/yfeng2022-8bc95b?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@YFeng2022](https://x.com/YFeng2022)
 - **Model:** GPT-6.3 Astra
@@ -26,4 +26,4 @@ A GPT-6.3 Astra motion design video by [@YFeng2022](https://x.com/YFeng2022). [O
 23–30 秒｜两座楼，一盏灯。 镜头从下方拉到天井侧面。上方木楼正立，下方木楼倒悬，灯停在中线。留两秒让观众看懂两座楼的关系，再让木头的最后一声回响慢慢退掉。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

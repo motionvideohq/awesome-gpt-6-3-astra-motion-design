@@ -1,8 +1,8 @@
 # Hogwarts wizard duel Blender short
 
-A GPT-6.3 Astra motion design video by [@ryanhn717](https://x.com/ryanhn717). [Original post](https://x.com/ryanhn717/status/2131634172821192815) · [Watch on MotionVideo](https://motionvideo.xyz/videos/ryanhn717-c1eb45?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@ryanhn717](https://x.com/ryanhn717). [Original post](https://x.com/ryanhn717/status/2131634172821192815) · [Watch on MotionVideo](https://motionvideo.xyz/videos/ryanhn717-c1eb45?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Hogwarts wizard duel Blender short](https://assets.motionvideo.xyz/motion/ryanhn717-c1eb45/poster-032662bebd.jpg)](https://motionvideo.xyz/videos/ryanhn717-c1eb45?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Hogwarts wizard duel Blender short](https://assets.motionvideo.xyz/motion/ryanhn717-c1eb45/poster-032662bebd.jpg)](https://motionvideo.xyz/videos/ryanhn717-c1eb45?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@ryanhn717](https://x.com/ryanhn717)
 - **Model:** GPT-6.3 Astra
@@ -21,4 +21,4 @@ A GPT-6.3 Astra motion design video by [@ryanhn717](https://x.com/ryanhn717). [O
 3. 视频时长：做  50s 左右的视频。场景都用 Blender 来搭建，不要侵权原著
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

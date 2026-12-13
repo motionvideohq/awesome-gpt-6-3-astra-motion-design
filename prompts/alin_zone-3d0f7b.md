@@ -1,8 +1,8 @@
 # Anime seaside train Blender short
 
-A GPT-6.3 Astra motion design video by [@alin_zone](https://x.com/alin_zone). [Original post](https://x.com/alin_zone/status/2131613273611247986) · [Watch on MotionVideo](https://motionvideo.xyz/videos/alin_zone-3d0f7b?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@alin_zone](https://x.com/alin_zone). [Original post](https://x.com/alin_zone/status/2131613273611247986) · [Watch on MotionVideo](https://motionvideo.xyz/videos/alin_zone-3d0f7b?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Anime seaside train Blender short](https://assets.motionvideo.xyz/motion/alin-zone-3d0f7b/poster-d9c93df417.jpg)](https://motionvideo.xyz/videos/alin_zone-3d0f7b?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Anime seaside train Blender short](https://assets.motionvideo.xyz/motion/alin-zone-3d0f7b/poster-d9c93df417.jpg)](https://motionvideo.xyz/videos/alin_zone-3d0f7b?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@alin_zone](https://x.com/alin_zone)
 - **Model:** GPT-6.3 Astra
@@ -100,4 +100,4 @@ Prompt 1: 《海上列车》｜日漫电影级动画 Prompt
 Prompt 2: 它看起来还是像个电子游戏。室内很假，室外和周围的环境也很假。想办法让它看起来像真实拍摄的影像，彻底消除渲染感。研究如何让场景变得真实，然后付诸实践，重新渲染。使用子Agent，把视频的不同片段交给它们，让它们判断是真是假，并解释原因。持续迭代，直到子Agent认为这些画面是真实的。在通过子Agent的测试之前，不要停止。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

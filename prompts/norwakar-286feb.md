@@ -1,8 +1,8 @@
 # Haunted mirror horror short
 
-A GPT-6.3 Astra motion design video by [@Norwakar](https://x.com/Norwakar). [Original post](https://x.com/Norwakar/status/2131943384541749639) · [Watch on MotionVideo](https://motionvideo.xyz/videos/norwakar-286feb?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@Norwakar](https://x.com/Norwakar). [Original post](https://x.com/Norwakar/status/2131943384541749639) · [Watch on MotionVideo](https://motionvideo.xyz/videos/norwakar-286feb?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Haunted mirror horror short](https://assets.motionvideo.xyz/motion/norwakar-286feb/poster-36f60aa355.jpg)](https://motionvideo.xyz/videos/norwakar-286feb?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Haunted mirror horror short](https://assets.motionvideo.xyz/motion/norwakar-286feb/poster-36f60aa355.jpg)](https://motionvideo.xyz/videos/norwakar-286feb?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@Norwakar](https://x.com/Norwakar)
 - **Model:** GPT-6.3 Astra
@@ -20,4 +20,4 @@ Prompt 2: increase the time to 30 to 40 seconds that's on par of what current vi
 Prompt 3: Broooo, make it more terrific and bone chilling with the unexpected shock movement and improve the shape and face of the creepyness and and more natural feel. Push the bar of quality and detailing. Impress me.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

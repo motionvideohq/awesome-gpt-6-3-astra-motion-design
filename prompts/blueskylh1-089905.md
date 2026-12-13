@@ -1,8 +1,8 @@
 # Anime-style rap music video for Astra 6.3
 
-A GPT-6.3 Astra motion design video by [@blueskylh1](https://x.com/blueskylh1). [Original post](https://x.com/blueskylh1/status/2131739671604723978) · [Watch on MotionVideo](https://motionvideo.xyz/videos/blueskylh1-089905?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@blueskylh1](https://x.com/blueskylh1). [Original post](https://x.com/blueskylh1/status/2131739671604723978) · [Watch on MotionVideo](https://motionvideo.xyz/videos/blueskylh1-089905?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Anime-style rap music video for Astra 6.3](https://assets.motionvideo.xyz/motion/blueskylh1-089905/poster-6d5f1739ab.jpg)](https://motionvideo.xyz/videos/blueskylh1-089905?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Anime-style rap music video for Astra 6.3](https://assets.motionvideo.xyz/motion/blueskylh1-089905/poster-6d5f1739ab.jpg)](https://motionvideo.xyz/videos/blueskylh1-089905?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@blueskylh1](https://x.com/blueskylh1)
 - **Model:** GPT-6.3 Astra
@@ -29,4 +29,4 @@ A GPT-6.3 Astra motion design video by [@blueskylh1](https://x.com/blueskylh1). 
 最终交付一支完整的 1080P、30FPS、有音乐、有剧情、有视觉冲击力的 MP4 成片。请自主完成制作并检查画质，直到达到可发布的水准。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

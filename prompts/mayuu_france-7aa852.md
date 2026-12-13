@@ -1,8 +1,8 @@
 # Astra 6.3 self-introduction launch film
 
-A GPT-6.3 Astra motion design video by [@Mayuu_France](https://x.com/Mayuu_France). [Original post](https://x.com/Mayuu_France/status/2131589130005983643) · [Watch on MotionVideo](https://motionvideo.xyz/videos/mayuu_france-7aa852?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@Mayuu_France](https://x.com/Mayuu_France). [Original post](https://x.com/Mayuu_France/status/2131589130005983643) · [Watch on MotionVideo](https://motionvideo.xyz/videos/mayuu_france-7aa852?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Astra 6.3 self-introduction launch film](https://assets.motionvideo.xyz/motion/mayuu-france-7aa852/poster-711ab056a8.jpg)](https://motionvideo.xyz/videos/mayuu_france-7aa852?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Astra 6.3 self-introduction launch film](https://assets.motionvideo.xyz/motion/mayuu-france-7aa852/poster-711ab056a8.jpg)](https://motionvideo.xyz/videos/mayuu_france-7aa852?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@Mayuu_France](https://x.com/Mayuu_France)
 - **Model:** GPT-6.3 Astra
@@ -42,4 +42,4 @@ Build it, compile it, render it, inspect the resulting frames, identify visual w
 Surprise me. Show me what you are capable of when nobody tells you how to think.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

@@ -1,8 +1,8 @@
 # Kinetic lyric music video
 
-A GPT-6.3 Astra motion design video by [@kabumaru555](https://x.com/kabumaru555). [Original post](https://x.com/kabumaru555/status/2131914929280332130) · [Watch on MotionVideo](https://motionvideo.xyz/videos/kabumaru555-b3821b?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@kabumaru555](https://x.com/kabumaru555). [Original post](https://x.com/kabumaru555/status/2131914929280332130) · [Watch on MotionVideo](https://motionvideo.xyz/videos/kabumaru555-b3821b?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Kinetic lyric music video](https://assets.motionvideo.xyz/motion/kabumaru555-b3821b/poster-f64d0b53cf.jpg)](https://motionvideo.xyz/videos/kabumaru555-b3821b?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Kinetic lyric music video](https://assets.motionvideo.xyz/motion/kabumaru555-b3821b/poster-f64d0b53cf.jpg)](https://motionvideo.xyz/videos/kabumaru555-b3821b?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@kabumaru555](https://x.com/kabumaru555)
 - **Model:** GPT-6.3 Astra
@@ -21,4 +21,4 @@ A GPT-6.3 Astra motion design video by [@kabumaru555](https://x.com/kabumaru555)
 一番の見せ場は、曲のどの瞬間に置くと最も効くかを考えてから作ってください。繰り返すサビも、その時点の感情に合わせてフレーム単位で構図、カット、文字の動きを変えてください。演出の強さには差をつけ、見せ場の前後に観客が受け止める時間を作ってください。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

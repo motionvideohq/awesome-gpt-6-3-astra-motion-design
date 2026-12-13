@@ -1,8 +1,8 @@
 # Azure dragon ink-wash animation
 
-A GPT-6.3 Astra motion design video by [@0xTanlang](https://x.com/0xTanlang). [Original post](https://x.com/0xTanlang/status/2131677747907031503) · [Watch on MotionVideo](https://motionvideo.xyz/videos/0xtanlang-54d572?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@0xTanlang](https://x.com/0xTanlang). [Original post](https://x.com/0xTanlang/status/2131677747907031503) · [Watch on MotionVideo](https://motionvideo.xyz/videos/0xtanlang-54d572?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Azure dragon ink-wash animation](https://assets.motionvideo.xyz/motion/0xtanlang-54d572/poster-711616c79d.jpg)](https://motionvideo.xyz/videos/0xtanlang-54d572?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Azure dragon ink-wash animation](https://assets.motionvideo.xyz/motion/0xtanlang-54d572/poster-711616c79d.jpg)](https://motionvideo.xyz/videos/0xtanlang-54d572?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@0xTanlang](https://x.com/0xTanlang)
 - **Model:** GPT-6.3 Astra
@@ -76,4 +76,4 @@ A GPT-6.3 Astra motion design video by [@0xTanlang](https://x.com/0xTanlang). [O
 最终交付完整源码、可独立播放的HTML和高清MP4视频。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

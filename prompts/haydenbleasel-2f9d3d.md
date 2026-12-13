@@ -1,8 +1,8 @@
 # Aretuza aerial flyover cinematic
 
-A GPT-6.3 Astra motion design video by [@haydenbleasel](https://x.com/haydenbleasel). [Original post](https://x.com/haydenbleasel/status/2131798038519967754) · [Watch on MotionVideo](https://motionvideo.xyz/videos/haydenbleasel-2f9d3d?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@haydenbleasel](https://x.com/haydenbleasel). [Original post](https://x.com/haydenbleasel/status/2131798038519967754) · [Watch on MotionVideo](https://motionvideo.xyz/videos/haydenbleasel-2f9d3d?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Aretuza aerial flyover cinematic](https://assets.motionvideo.xyz/motion/haydenbleasel-2f9d3d/poster-58423578de.jpg)](https://motionvideo.xyz/videos/haydenbleasel-2f9d3d?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Aretuza aerial flyover cinematic](https://assets.motionvideo.xyz/motion/haydenbleasel-2f9d3d/poster-58423578de.jpg)](https://motionvideo.xyz/videos/haydenbleasel-2f9d3d?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@haydenbleasel](https://x.com/haydenbleasel)
 - **Model:** GPT-6.3 Astra
@@ -34,4 +34,4 @@ Make the scenery as breathtaking and awe-inspiring as possible. Capture the feel
 Create your own custom GPU-accelerated renderer in C++ or Rust. Develop the procedural geometry, materials, environmental simulations, lighting systems, and camera choreography necessary to achieve this vision. Work on this for 9 hours, continuously rendering previews, critically evaluating the visual results, and iterating on every aspect of the scene to achieve the highest possible quality. Deliver the final edited cinematic sequence as a single video file, alongside the complete renderer source code.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

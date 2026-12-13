@@ -1,8 +1,8 @@
 # Japanese vertical Astra launch promo with wireframe manta
 
-A GPT-6.3 Astra motion design video by [@yabaishimarisu](https://x.com/yabaishimarisu). [Original post](https://x.com/yabaishimarisu/status/2131949802544112058) · [Watch on MotionVideo](https://motionvideo.xyz/videos/yabaishimarisu-d43122?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@yabaishimarisu](https://x.com/yabaishimarisu). [Original post](https://x.com/yabaishimarisu/status/2131949802544112058) · [Watch on MotionVideo](https://motionvideo.xyz/videos/yabaishimarisu-d43122?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Japanese vertical Astra launch promo with wireframe manta](https://assets.motionvideo.xyz/motion/yabaishimarisu-d43122/poster-95b9c75f3d.jpg)](https://motionvideo.xyz/videos/yabaishimarisu-d43122?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Japanese vertical Astra launch promo with wireframe manta](https://assets.motionvideo.xyz/motion/yabaishimarisu-d43122/poster-95b9c75f3d.jpg)](https://motionvideo.xyz/videos/yabaishimarisu-d43122?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@yabaishimarisu](https://x.com/yabaishimarisu)
 - **Model:** GPT-6.3 Astra
@@ -38,4 +38,4 @@ GPT-6.3 Astraの発表を紹介する、15秒の日本語縦型動画を制作�
 上質で映画的な光、奥行きのある動き、読みやすい日本語。音楽は重厚で広がりのあるオリジナル曲にしてください。公式動画の素材、実在サービスの画面、既存楽曲は流用しないでください。完成後に文字化け、音割れ、映像と音の同期を確認してください。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

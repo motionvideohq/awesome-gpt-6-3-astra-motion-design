@@ -1,8 +1,8 @@
 # Orbital terminal space opera short
 
-A GPT-6.3 Astra motion design video by [@That1AiGuy](https://x.com/That1AiGuy). [Original post](https://x.com/That1AiGuy/status/2131739698687025172) · [Watch on MotionVideo](https://motionvideo.xyz/videos/that1aiguy-ee8c14?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@That1AiGuy](https://x.com/That1AiGuy). [Original post](https://x.com/That1AiGuy/status/2131739698687025172) · [Watch on MotionVideo](https://motionvideo.xyz/videos/that1aiguy-ee8c14?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Orbital terminal space opera short](https://assets.motionvideo.xyz/motion/that1aiguy-ee8c14/poster-83a83ed234.jpg)](https://motionvideo.xyz/videos/that1aiguy-ee8c14?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Orbital terminal space opera short](https://assets.motionvideo.xyz/motion/that1aiguy-ee8c14/poster-83a83ed234.jpg)](https://motionvideo.xyz/videos/that1aiguy-ee8c14?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@That1AiGuy](https://x.com/That1AiGuy)
 - **Model:** GPT-6.3 Astra
@@ -69,4 +69,4 @@ Render exactly 720 frames at 30 fps with a 48 kHz stereo mix. Deliver a 1920 × 
 Inspect the opening, the eclipse, the first pilot pass, the closest hull detail and the retreat at full resolution. Verify the flight paths clear the architecture, the reflections stay fixed to the world, the sound and picture start together and there are no repeated or missing frames.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

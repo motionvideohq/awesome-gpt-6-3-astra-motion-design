@@ -1,8 +1,8 @@
 # Photorealistic Sutro Baths Blender fly-through
 
-A GPT-6.3 Astra motion design video by [@sharifshameem](https://x.com/sharifshameem). [Original post](https://x.com/sharifshameem/status/2131470229683548483) · [Watch on MotionVideo](https://motionvideo.xyz/videos/sharifshameem-5d2f8a?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@sharifshameem](https://x.com/sharifshameem). [Original post](https://x.com/sharifshameem/status/2131470229683548483) · [Watch on MotionVideo](https://motionvideo.xyz/videos/sharifshameem-5d2f8a?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Photorealistic Sutro Baths Blender fly-through](https://assets.motionvideo.xyz/motion/sharifshameem-5d2f8a/poster-106c835e01.jpg)](https://motionvideo.xyz/videos/sharifshameem-5d2f8a?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Photorealistic Sutro Baths Blender fly-through](https://assets.motionvideo.xyz/motion/sharifshameem-5d2f8a/poster-106c835e01.jpg)](https://motionvideo.xyz/videos/sharifshameem-5d2f8a?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@sharifshameem](https://x.com/sharifshameem)
 - **Model:** GPT-6.3 Astra
@@ -22,4 +22,4 @@ Make the scene incredibly detailed, with people doing things that appear realist
 Prompt 2: it still looks like a video game. the interior looks fake. the exterior and surrounding area looks fake. figure out how to make it look like real footage. not a render. it looks fake. figure out how to make it look REAL. re-render. research how to make a scene look real. then do it. use subagents and pass them parts of the video and ask them to determine if it is real or fake, and to provide feedback as to why. then keep going until the subagents say they are real. do not stop until you pass the subagents test.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

@@ -1,8 +1,8 @@
 # Fetchbit launch film
 
-A GPT-6.3 Astra motion design video by [@mdikxz](https://x.com/mdikxz). [Original post](https://x.com/mdikxz/status/2131789782665900502) · [Watch on MotionVideo](https://motionvideo.xyz/videos/mdikxz-7e3245?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@mdikxz](https://x.com/mdikxz). [Original post](https://x.com/mdikxz/status/2131789782665900502) · [Watch on MotionVideo](https://motionvideo.xyz/videos/mdikxz-7e3245?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Fetchbit launch film](https://assets.motionvideo.xyz/motion/mdikxz-7e3245/poster-23d74bcb08.jpg)](https://motionvideo.xyz/videos/mdikxz-7e3245?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Fetchbit launch film](https://assets.motionvideo.xyz/motion/mdikxz-7e3245/poster-23d74bcb08.jpg)](https://motionvideo.xyz/videos/mdikxz-7e3245?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@mdikxz](https://x.com/mdikxz)
 - **Model:** GPT-6.3 Astra
@@ -28,4 +28,4 @@ TIMELINE:
 AUDIO: 120 BPM groove, beat-synced cuts and custom SFX.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

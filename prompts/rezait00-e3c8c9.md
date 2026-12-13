@@ -1,8 +1,8 @@
 # Neon pinball city meteor film
 
-A GPT-6.3 Astra motion design video by [@RezAIT00](https://x.com/RezAIT00). [Original post](https://x.com/RezAIT00/status/2131486393125700094) · [Watch on MotionVideo](https://motionvideo.xyz/videos/rezait00-e3c8c9?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@RezAIT00](https://x.com/RezAIT00). [Original post](https://x.com/RezAIT00/status/2131486393125700094) · [Watch on MotionVideo](https://motionvideo.xyz/videos/rezait00-e3c8c9?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Neon pinball city meteor film](https://assets.motionvideo.xyz/motion/rezait00-e3c8c9/poster-eae40c04f9.jpg)](https://motionvideo.xyz/videos/rezait00-e3c8c9?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Neon pinball city meteor film](https://assets.motionvideo.xyz/motion/rezait00-e3c8c9/poster-eae40c04f9.jpg)](https://motionvideo.xyz/videos/rezait00-e3c8c9?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@RezAIT00](https://x.com/RezAIT00)
 - **Model:** GPT-6.3 Astra
@@ -249,4 +249,4 @@ In your final reply, provide:
 - a 3–5 line summary
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

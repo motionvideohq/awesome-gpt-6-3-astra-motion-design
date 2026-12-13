@@ -1,8 +1,8 @@
 # Anime illustration speedpaint timelapse
 
-A GPT-6.3 Astra motion design video by [@lkzxst](https://x.com/lkzxst). [Original post](https://x.com/lkzxst/status/2131732711031402751) · [Watch on MotionVideo](https://motionvideo.xyz/videos/lkzxst-5889ee?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@lkzxst](https://x.com/lkzxst). [Original post](https://x.com/lkzxst/status/2131732711031402751) · [Watch on MotionVideo](https://motionvideo.xyz/videos/lkzxst-5889ee?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![Anime illustration speedpaint timelapse](https://assets.motionvideo.xyz/motion/lkzxst-5889ee/poster-5f24d6e9b8.jpg)](https://motionvideo.xyz/videos/lkzxst-5889ee?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![Anime illustration speedpaint timelapse](https://assets.motionvideo.xyz/motion/lkzxst-5889ee/poster-5f24d6e9b8.jpg)](https://motionvideo.xyz/videos/lkzxst-5889ee?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@lkzxst](https://x.com/lkzxst)
 - **Model:** GPT-6.3 Astra
@@ -28,4 +28,4 @@ Layer Pipeline (No linear top-to-bottom wipes):
 5. Final Hold (38s-40s): Smoothly reset rotation to 0° and zoom to 100%, holding on the exact original uploaded image for 2s.
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

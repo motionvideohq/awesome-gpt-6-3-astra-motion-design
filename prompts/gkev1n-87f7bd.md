@@ -1,8 +1,8 @@
 # GPT-6.3 Astra cinematic hello world intro
 
-A GPT-6.3 Astra motion design video by [@GKev1n](https://x.com/GKev1n). [Original post](https://x.com/GKev1n/status/2131667875958030487) · [Watch on MotionVideo](https://motionvideo.xyz/videos/gkev1n-87f7bd?utm_source=github&utm_medium=readme&utm_campaign=.)
+A GPT-6.3 Astra motion design video by [@GKev1n](https://x.com/GKev1n). [Original post](https://x.com/GKev1n/status/2131667875958030487) · [Watch on MotionVideo](https://motionvideo.xyz/videos/gkev1n-87f7bd?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
-[![GPT-6.3 Astra cinematic hello world intro](https://assets.motionvideo.xyz/motion/gkev1n-87f7bd/poster-77b6bcd84f.jpg)](https://motionvideo.xyz/videos/gkev1n-87f7bd?utm_source=github&utm_medium=readme&utm_campaign=.)
+[![GPT-6.3 Astra cinematic hello world intro](https://assets.motionvideo.xyz/motion/gkev1n-87f7bd/poster-77b6bcd84f.jpg)](https://motionvideo.xyz/videos/gkev1n-87f7bd?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)
 
 - **Creator:** [@GKev1n](https://x.com/GKev1n)
 - **Model:** GPT-6.3 Astra
@@ -21,4 +21,4 @@ A GPT-6.3 Astra motion design video by [@GKev1n](https://x.com/GKev1n). [Origina
 你拥有完全的创作自由，可以使用多个智能体。给我一个惊喜。
 ```
 
-More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=.)
+More GPT-6.3 Astra motion design: [motionvideo.xyz/model/gpt-6-3-astra](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)

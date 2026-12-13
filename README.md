@@ -4,16 +4,16 @@ Motion design and motion graphics videos made with **GPT-6.3 Astra**, each with 
 
 Every video here was made by asking GPT-6.3 Astra to write the animation as code. Pick one, open its prompt or skill, and make your own.
 
-**[▶ Watch all 39 on MotionVideo](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)**
+**[▶ Watch all 40 on MotionVideo](https://motionvideo.xyz/model/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-motion-design)**
 
-- 39 motion design videos: 38 with a shared prompt in [`prompts/`](prompts/) and 2 with an agent skill
+- 40 motion design videos: 39 with a shared prompt in [`prompts/`](prompts/) and 2 with an agent skill
 - Machine-readable list in [`data/videos.json`](data/videos.json)
 - Every entry credits its creator and links to the original post
 - Latest video: 2026-12-12
 
 ## Contents
 
-- [Product UI and launch films](#product-ui-and-launch-films) (3)
+- [Product UI and launch films](#product-ui-and-launch-films) (4)
 - [Kinetic typography](#kinetic-typography) (3)
 - [Shapes and abstract loops](#shapes-and-abstract-loops) (7)
 - [Particles and generative motion](#particles-and-generative-motion) (8)
@@ -26,7 +26,8 @@ Every video here was made by asking GPT-6.3 Astra to write the animation as code
 ## Product UI and launch films
 
 <table>
-<tr><td width="33%" valign="top"><a href="https://motionvideo.xyz/videos/viticci-6ad173?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-6-3-astra-motion-design"><img src="https://assets.motionvideo.xyz/motion/viticci-6ad173/poster-8fdf285783.jpg" alt="Keyboard and dictation app 3D promo video: GPT-6.3 Astra motion design by @viticci" width="100%"></a><br><b>Keyboard and dictation app 3D promo video</b><br><a href="https://x.com/viticci/status/2131481874816278683"><b>@viticci</b></a> · <a href="prompts/viticci-6ad173.md">Prompt</a><br><sub>Blender · One-shot</sub></td><td width="33%" valign="top"><a href="https://motionvideo.xyz/videos/jiayuan_jy-dc7b94?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-6-3-astra-motion-design"><img src="https://assets.motionvideo.xyz/motion/jiayuan-jy-dc7b94/poster-547bedabf9.jpg" alt="Multica promo video: GPT-6.3 Astra motion design by @jiayuan_jy" width="100%"></a><br><b>Multica promo video</b><br><a href="https://x.com/jiayuan_jy/status/2131481826615296081"><b>@jiayuan_jy</b></a> · <a href="prompts/jiayuan_jy-dc7b94.md">Prompt</a><br><sub>One-shot</sub></td><td width="33%" valign="top"><a href="https://motionvideo.xyz/videos/miguel07code-283db2?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-6-3-astra-motion-design"><img src="https://assets.motionvideo.xyz/motion/miguel07code-283db2/poster-bcb3382e23.jpg" alt="Claude launch video HyperFrames rebuild: GPT-6.3 Astra motion design by @Miguel07Code" width="100%"></a><br><b>Claude launch video HyperFrames rebuild</b><br><a href="https://x.com/Miguel07Code/status/2131477015249420510"><b>@Miguel07Code</b></a> · <a href="https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video">Skill</a><br><sub>HyperFrames · One-shot</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://motionvideo.xyz/videos/baran__robin-91523c?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-6-3-astra-motion-design"><img src="https://assets.motionvideo.xyz/motion/baran-robin-91523c/poster-1b41c2ed97.jpg" alt="Higgsfield launch film: GPT-6.3 Astra motion design by @baran__robin" width="100%"></a><br><b>Higgsfield launch film</b><br><a href="https://x.com/baran__robin/status/2131546810984603878"><b>@baran__robin</b></a> · <a href="prompts/baran__robin-91523c.md">Prompt</a></td><td width="33%" valign="top"><a href="https://motionvideo.xyz/videos/viticci-6ad173?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-6-3-astra-motion-design"><img src="https://assets.motionvideo.xyz/motion/viticci-6ad173/poster-8fdf285783.jpg" alt="Keyboard and dictation app 3D promo video: GPT-6.3 Astra motion design by @viticci" width="100%"></a><br><b>Keyboard and dictation app 3D promo video</b><br><a href="https://x.com/viticci/status/2131481874816278683"><b>@viticci</b></a> · <a href="prompts/viticci-6ad173.md">Prompt</a><br><sub>Blender · One-shot</sub></td><td width="33%" valign="top"><a href="https://motionvideo.xyz/videos/jiayuan_jy-dc7b94?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-6-3-astra-motion-design"><img src="https://assets.motionvideo.xyz/motion/jiayuan-jy-dc7b94/poster-547bedabf9.jpg" alt="Multica promo video: GPT-6.3 Astra motion design by @jiayuan_jy" width="100%"></a><br><b>Multica promo video</b><br><a href="https://x.com/jiayuan_jy/status/2131481826615296081"><b>@jiayuan_jy</b></a> · <a href="prompts/jiayuan_jy-dc7b94.md">Prompt</a><br><sub>One-shot</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://motionvideo.xyz/videos/miguel07code-283db2?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-6-3-astra-motion-design"><img src="https://assets.motionvideo.xyz/motion/miguel07code-283db2/poster-bcb3382e23.jpg" alt="Claude launch video HyperFrames rebuild: GPT-6.3 Astra motion design by @Miguel07Code" width="100%"></a><br><b>Claude launch video HyperFrames rebuild</b><br><a href="https://x.com/Miguel07Code/status/2131477015249420510"><b>@Miguel07Code</b></a> · <a href="https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video">Skill</a><br><sub>HyperFrames · One-shot</sub></td><td width="33%"></td><td width="33%"></td></tr>
 </table>
 
 ## Kinetic typography

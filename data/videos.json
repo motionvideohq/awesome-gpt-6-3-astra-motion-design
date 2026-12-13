@@ -42,6 +42,29 @@
     "skill_url": null
   },
   {
+    "slug": "happyruler-25e6e0",
+    "title": "Parappa-style lyric music video",
+    "creator": "HappyRuler",
+    "post_url": "https://x.com/HappyRuler/status/2131993391189938276",
+    "motionvideo_url": "https://motionvideo.xyz/videos/happyruler-25e6e0",
+    "poster_url": "https://assets.motionvideo.xyz/motion/happyruler-25e6e0/poster-c29a5389d0.jpg",
+    "video_url": "https://assets.motionvideo.xyz/motion/happyruler-25e6e0/video-3f7e849fbe.mp4",
+    "width": 1920,
+    "height": 1080,
+    "posted": "2026-12-13",
+    "model": "GPT-6.3 Astra",
+    "categories": [
+      "kinetic-type",
+      "characters",
+      "music"
+    ],
+    "stack": null,
+    "effort": null,
+    "iterations": null,
+    "prompt": "リリックモーション付きアニメMV作って」と。\n\n🎬 ビデオギャラリー（ゲームもあるよ🍕）\n▶ https://happyruler-music-gallery.happyruler.chatgpt.site",
+    "skill_url": null
+  },
+  {
     "slug": "multiperspectiv-6e7426",
     "title": "Humanity-themed AI music video",
     "creator": "multiperspectiv",
@@ -914,6 +937,27 @@
     "skill_url": null
   },
   {
+    "slug": "norwakar-286feb",
+    "title": "Haunted mirror horror short",
+    "creator": "Norwakar",
+    "post_url": "https://x.com/Norwakar/status/2131943384541749639",
+    "motionvideo_url": "https://motionvideo.xyz/videos/norwakar-286feb",
+    "poster_url": "https://assets.motionvideo.xyz/motion/norwakar-286feb/poster-36f60aa355.jpg",
+    "video_url": "https://assets.motionvideo.xyz/motion/norwakar-286feb/video-14216e88ea.mp4",
+    "width": 2048,
+    "height": 1080,
+    "posted": "2026-12-13",
+    "model": "GPT-6.3 Astra",
+    "categories": [
+      "characters"
+    ],
+    "stack": null,
+    "effort": null,
+    "iterations": "few-rounds",
+    "prompt": "Prompt 1: Ultra-realistic 2K 60 FPS cinematic video. Creepy mirror in abandoned house. Shot 1 (0-5s): tracking shot approaching mirror. Perfect match-cut at 5s on reflection showing empty room vs full room. B-roll: shadows lengthening. Camera: dolly + push-in. Eerie harmonic drones + glitch echoes. Procedural shaders, 2K 60fps, no assets.\n\nPrompt 2: increase the time to 30 to 40 seconds that's on par of what current video editors deliver on prod quality\n\nPrompt 3: Broooo, make it more terrific and bone chilling with the unexpected shock movement and improve the shape and face of the creepyness and and more natural feel. Push the bar of quality and detailing. Impress me.",
+    "skill_url": null
+  },
+  {
     "slug": "_made_by_joy-74c588",
     "title": "AI new-abilities self-explainer video",
     "creator": "_made_by_joy",
@@ -1715,6 +1759,28 @@
     "skill_url": null
   },
   {
+    "slug": "sibucho_labo-eea0ad",
+    "title": "Toy lathe design film",
+    "creator": "sibucho_labo",
+    "post_url": "https://x.com/sibucho_labo/status/2131886821898678758",
+    "motionvideo_url": "https://motionvideo.xyz/videos/sibucho_labo-eea0ad",
+    "poster_url": "https://assets.motionvideo.xyz/motion/sibucho-labo-eea0ad/poster-c5c9cf75af.jpg",
+    "video_url": "https://assets.motionvideo.xyz/motion/sibucho-labo-eea0ad/video-ae7d712f67.mp4",
+    "width": 1920,
+    "height": 1080,
+    "posted": "2026-12-12",
+    "model": "GPT-6.3 Astra",
+    "categories": [
+      "diagrams",
+      "product-ui"
+    ],
+    "stack": null,
+    "effort": null,
+    "iterations": "one-shot",
+    "prompt": "子供向けの旋盤を設計して』とだけ指示、コンセプト～詳細設計まで丸投げ🤪GPT-6.3 Astraでチャレンジ🔎\n\n想像してたよりだいぶ子供向けに仕上がった、ちょっと想定外🤣ちゃんと指定すればよかったー、ただSNS投稿用の紹介動画のクオリティは爆上がり👀\n\nこれで燃費も相当良いんだから、凄まじいな・・・",
+    "skill_url": null
+  },
+  {
     "slug": "ayu_ai_0912-b33844",
     "title": "Parkour Santa side-scrolling night delivery animation",
     "creator": "Ayu_AI_0912",
@@ -2058,6 +2124,28 @@
     "effort": null,
     "iterations": null,
     "prompt": "Create me a visual video explainer with insane animations that explains the attention mechanism in LLMs. Get extremely creative with the animations, but I need something that's intuitive and helps explain the concepts.",
+    "skill_url": null
+  },
+  {
+    "slug": "baran__robin-074194",
+    "title": "Astra self-introduction reel",
+    "creator": "baran__robin",
+    "post_url": "https://x.com/baran__robin/status/2131832887301329112",
+    "motionvideo_url": "https://motionvideo.xyz/videos/baran__robin-074194",
+    "poster_url": "https://assets.motionvideo.xyz/motion/baran-robin-074194/poster-d18ac82b18.jpg",
+    "video_url": "https://assets.motionvideo.xyz/motion/baran-robin-074194/video-2e31acef7c.mp4",
+    "width": 1920,
+    "height": 1080,
+    "posted": "2026-12-12",
+    "model": "GPT-6.3 Astra",
+    "categories": [
+      "kinetic-type",
+      "shapes"
+    ],
+    "stack": null,
+    "effort": null,
+    "iterations": "one-shot",
+    "prompt": "Introduce yourself to the world and show what you can do.",
     "skill_url": null
   },
   {
@@ -3243,6 +3331,28 @@
     "effort": null,
     "iterations": null,
     "prompt": "Pick a fascinating true story about art and money. Create a 60-second Vox-style documentary using code, animated paper collages, cinematic sound design and a narrator of your choice. Make it addictive to watch. Export in 16:9, 1080p.",
+    "skill_url": null
+  },
+  {
+    "slug": "rezait00-5b35e6",
+    "title": "World slices XXL miniature film",
+    "creator": "RezAIT00",
+    "post_url": "https://x.com/RezAIT00/status/2131765093293576291",
+    "motionvideo_url": "https://motionvideo.xyz/videos/rezait00-5b35e6",
+    "poster_url": "https://assets.motionvideo.xyz/motion/rezait00-5b35e6/poster-97ec6a928f.jpg",
+    "video_url": "https://assets.motionvideo.xyz/motion/rezait00-5b35e6/video-6789b54649.mp4",
+    "width": 2560,
+    "height": 1440,
+    "posted": "2026-12-12",
+    "model": "GPT-6.3 Astra",
+    "categories": [
+      "shapes",
+      "characters"
+    ],
+    "stack": null,
+    "effort": null,
+    "iterations": null,
+    "prompt": "Act as the implementation sub-agent for this task.\n\nStart now. You are the lead builder and art director for the user's full second generation of World Slices XXL — The Great Turn. The user explicitly requests and authorizes you to spawn multiple additional GPT-6.3 Astra xhigh Fast agents to work in parallel, for speed AND quality. Their top priority is a visibly better, more detailed generation than the Sonnet 5.6 World Slices XL original. They rejected the first Astra generation. Treat this as a long showcase production. Take the hours and visual iterations necessary. Fast means priority service. You own delivery of the actual world and both rendered films, not a plan.\n\nLocal Windows project, all work under {{FOLDER}} . Use this absolute working directory in commands and give it to every worker. I prepared a separate copy of the first Astra source and scripts, installed dependencies, and verified the baseline build matches the old HTML byte for byte. No old renders copied. The user-approved instructions are in that folder. Read brief/01-detail-pass.md, brief/02-the-great-turn.md and the country detail sections of brief/03-original-xl.md in full using chunks to avoid truncation. brief/sonnet-frames.txt gives local absolute paths to all 12 Sonnet PNGs. Inspect them at full resolution. Original runs and repository are read-only. Use Sonnet frames as visual references only. The first Astra layout, repeated studio, generic streets, conical mesas and recoloured Taj in Mexico must be replaced. Preserve the working rail, Turn and capture infrastructure where useful. No publishing, push or external messages.\n\nAct on the team request immediately. Split work with multiple concurrent implementation agents, explicitly selecting codex / gpt-6.3-astra with target.options reasoningEffort=xhigh and serviceTier=priority on every T3 delegate_task. Follow the platform orchestration instructions for requested settings, check capabilities before first delegation, use shared isolation and disjoint file ownership, and verify actual returned settings. If T3 nesting is unavailable use the supported native subagents inheriting your exact Astra 6.3 xhigh Fast settings if supported and permitted. No unasked provider, model, effort or speed changes. If you encounter a genuine delegation restriction report the specific blocker promptly so the parent can assist. Give each worker its own relevant reference paths, source files and deliverables. Workers should implement, inspect and refine, with no recursive delegation. Aim for dedicated country builders (one per pair in waves if useful), plus specialist help with terrain, water, light, materials and animated life. You own shared interfaces, camera continuity, visual review and final integration. Split the current concatenated bundle into independently owned modules early so workers can build concurrently. Coordinate previews so parallel writers never overwrite each other's files or a final build. Keep the single RTX 5090 available for coordinated renders. About 24 GiB free at setup. Pipe frames into ffmpeg, use resumable encoded chunks, monitor free space.\n\nBrazil is the first integrated visual proof. Build the full Copacabana coast, shoot the matched view at 1920x1080, the six-second action and the reverse street. While it’s being made other agents can implement independent work. Compare actual renders against the original, fix weaknesses and repeat. Repeat matched comparisons for all eight original countries, with real depth, texture, life and grounded actions, and give each reverse country its own geography, landmark, neighbourhood and interior. Bring in a fresh xhigh Fast visual reviewer for candid matched-frame critique once integrated, correct defects before full capture. Preserve reference comparisons in a separate review folder. Maintain a short progress file with assignments, agent settings, paths to proofs, criticism and remaining work for resumability. Do not stop at a prototype, the first proof, dispatch of workers, or encoding checks. Finish the full corrected brief, including an offline explorable HTML, wide 192s and native vertical 24s films with synthesized sound, stills, verification, and candid visual comparison. Report the strongest and weakest matched views with absolute file paths, actual team makeup and any limitations. Do not claim a win based on size, code, timing or resolution.",
     "skill_url": null
   },
   {
@@ -4619,6 +4729,29 @@
     "skill_url": null
   },
   {
+    "slug": "neiro_suno05-0fbf33",
+    "title": "Relationship theory music video",
+    "creator": "neiro_suno05",
+    "post_url": "https://x.com/neiro_suno05/status/2131685789813874816",
+    "motionvideo_url": "https://motionvideo.xyz/videos/neiro_suno05-0fbf33",
+    "poster_url": "https://assets.motionvideo.xyz/motion/neiro-suno05-0fbf33/poster-408ce7eff0.jpg",
+    "video_url": "https://assets.motionvideo.xyz/motion/neiro-suno05-0fbf33/video-7910d8c1e7.mp4",
+    "width": 1920,
+    "height": 1080,
+    "posted": "2026-12-12",
+    "model": "GPT-6.3 Astra",
+    "categories": [
+      "characters",
+      "music",
+      "kinetic-type"
+    ],
+    "stack": null,
+    "effort": null,
+    "iterations": "one-shot",
+    "prompt": "キャラクターシートを自由に使って、『関係性理論』のMVを作って！\n必要なら背景とかは自由に作って！",
+    "skill_url": null
+  },
+  {
     "slug": "averyrunsai-f31827",
     "title": "Explainer-video skill demo film",
     "creator": "AveryRunsAI",
@@ -5184,6 +5317,28 @@
     "skill_url": null
   },
   {
+    "slug": "danta_aigc-2a21a3",
+    "title": "Personal brand intro video",
+    "creator": "danta_aigc",
+    "post_url": "https://x.com/danta_aigc/status/2131653890072580312",
+    "motionvideo_url": "https://motionvideo.xyz/videos/danta_aigc-2a21a3",
+    "poster_url": "https://assets.motionvideo.xyz/motion/danta-aigc-2a21a3/poster-1040b3303a.jpg",
+    "video_url": "https://assets.motionvideo.xyz/motion/danta-aigc-2a21a3/video-5ffd7df0c1.mp4",
+    "width": 1920,
+    "height": 1080,
+    "posted": "2026-12-12",
+    "model": "GPT-6.3 Astra",
+    "categories": [
+      "kinetic-type",
+      "photos"
+    ],
+    "stack": null,
+    "effort": null,
+    "iterations": "few-rounds",
+    "prompt": "Prompt 1: https://x.com/ama_huangama/status/2131612180499890305\n\n你参考下这个视频 结合之前对我的理解，如果内容不够你了解我的 可以再去我们本地ob 知识库内看我的文章，然后做一个类似这种视频出来，具体做视频之前要给我确定下内容。\n\nPrompt 2: 我觉得这个开头不是很好，我想做的是一个个人介绍的视频，主要是让大家知道我是谁，我之前做过什么，拿到过哪些结果，以及我现在在做什么。你再围绕这个方向优化一下分镜。\n\nPrompt 3: 好 你按这个做吧",
+    "skill_url": null
+  },
+  {
     "slug": "bonnieastra-030cae",
     "title": "Earth-in-a-claw-machine sci-fi twist short",
     "creator": "bonnieastra",
@@ -5681,6 +5836,27 @@
     "effort": null,
     "iterations": null,
     "prompt": "帮我根据oc的人设图，给酔いどれ知らず (不知醉)做曲绘mv，要求发挥你的想象力和审美，拿出来惊世巨作，让世人折服你的审美和艺术水平！",
+    "skill_url": null
+  },
+  {
+    "slug": "koe_ai414-81aa8b",
+    "title": "Fictional robot shooter footage",
+    "creator": "koe_ai414",
+    "post_url": "https://x.com/koe_ai414/status/2131639003640418554",
+    "motionvideo_url": "https://motionvideo.xyz/videos/koe_ai414-81aa8b",
+    "poster_url": "https://assets.motionvideo.xyz/motion/koe-ai414-81aa8b/poster-b889b21148.jpg",
+    "video_url": "https://assets.motionvideo.xyz/motion/koe-ai414-81aa8b/video-880eb9048b.mp4",
+    "width": 1440,
+    "height": 810,
+    "posted": "2026-12-12",
+    "model": "GPT-6.3 Astra",
+    "categories": [
+      "characters"
+    ],
+    "stack": null,
+    "effort": null,
+    "iterations": null,
+    "prompt": "なんかゲームの映像作って、架空のゲーム映像かな。ロボットと戦うとかでもいいし。なんかあの戦うやつ。",
     "skill_url": null
   },
   {
@@ -7485,6 +7661,27 @@
     "skill_url": null
   },
   {
+    "slug": "shields_pikes-703033",
+    "title": "Book promo video",
+    "creator": "shields_pikes",
+    "post_url": "https://x.com/shields_pikes/status/2131538199503880576",
+    "motionvideo_url": "https://motionvideo.xyz/videos/shields_pikes-703033",
+    "poster_url": "https://assets.motionvideo.xyz/motion/shields-pikes-703033/poster-dc0b1e7cd1.jpg",
+    "video_url": "https://assets.motionvideo.xyz/motion/shields-pikes-703033/video-3eea9a0e8e.mp4",
+    "width": 1080,
+    "height": 1350,
+    "posted": "2026-12-11",
+    "model": "GPT-6.3 Astra",
+    "categories": [
+      "kinetic-type"
+    ],
+    "stack": null,
+    "effort": null,
+    "iterations": "one-shot",
+    "prompt": "『LIFE with AI —— AIが人を超えていく時代の生存戦略』を多くの人が読みたくなるような、わかりやすくて魅力的な紹介動画を作って。Xに投稿する目的で使います。",
+    "skill_url": null
+  },
+  {
     "slug": "hajime2ai-844ca0",
     "title": "Battle of Midway 3D overhead documentary demo",
     "creator": "hajime2ai",
@@ -7916,6 +8113,27 @@
     "skill_url": null
   },
   {
+    "slug": "tassosmorfis-c97130",
+    "title": "Gyro assembly in 3D",
+    "creator": "TassosMorfis",
+    "post_url": "https://x.com/TassosMorfis/status/2131498627575206211",
+    "motionvideo_url": "https://motionvideo.xyz/videos/tassosmorfis-c97130",
+    "poster_url": "https://assets.motionvideo.xyz/motion/tassosmorfis-c97130/poster-24e7159d18.jpg",
+    "video_url": "https://assets.motionvideo.xyz/motion/tassosmorfis-c97130/video-3439d17731.mp4",
+    "width": 1152,
+    "height": 1440,
+    "posted": "2026-12-11",
+    "model": "GPT-6.3 Astra",
+    "categories": [
+      "shapes"
+    ],
+    "stack": null,
+    "effort": null,
+    "iterations": null,
+    "prompt": "Make me a 3D video that shows how a gyro is assembled. I do not want to see the hands of someone making it : just the ingredients as they layer in",
+    "skill_url": null
+  },
+  {
     "slug": "geongeorgek-fe928d",
     "title": "Spirited Away bathhouse FPV drone flight",
     "creator": "geongeorgek",
@@ -7956,6 +8174,27 @@
     "effort": null,
     "iterations": "one-shot",
     "prompt": "人類をテーマにした信じられないくらいエモい歌詞を書いて、SunoMCPで曲にしてみてください。あなたが良いと思った曲を採用してみてください。そしてそのMVまで作ってください。",
+    "skill_url": null
+  },
+  {
+    "slug": "ikura_no_oyaji-200508",
+    "title": "Super sentai robot battle",
+    "creator": "ikura_no_oyaji",
+    "post_url": "https://x.com/ikura_no_oyaji/status/2131495196080927200",
+    "motionvideo_url": "https://motionvideo.xyz/videos/ikura_no_oyaji-200508",
+    "poster_url": "https://assets.motionvideo.xyz/motion/ikura-no-oyaji-200508/poster-ecccd0a746.jpg",
+    "video_url": "https://assets.motionvideo.xyz/motion/ikura-no-oyaji-200508/video-6f3c3fd97c.mp4",
+    "width": 960,
+    "height": 540,
+    "posted": "2026-12-11",
+    "model": "GPT-6.3 Astra",
+    "categories": [
+      "characters"
+    ],
+    "stack": "Three.js",
+    "effort": "high",
+    "iterations": null,
+    "prompt": "three.jsを用いて、日本のスーパー戦隊ロボバトルを表現して。最高精度。",
     "skill_url": null
   },
   {
@@ -8627,6 +8866,27 @@
     "effort": null,
     "iterations": null,
     "prompt": "generate a realistic threejs animation without any models of a kingfisher bird hunting that dives at the end",
+    "skill_url": null
+  },
+  {
+    "slug": "connntext-15c7f6",
+    "title": "Solstice shadow sculpture film",
+    "creator": "connntext",
+    "post_url": "https://x.com/connntext/status/2131474777244393689",
+    "motionvideo_url": "https://motionvideo.xyz/videos/connntext-15c7f6",
+    "poster_url": "https://assets.motionvideo.xyz/motion/connntext-15c7f6/poster-65a821260e.jpg",
+    "video_url": "https://assets.motionvideo.xyz/motion/connntext-15c7f6/video-11872628ac.mp4",
+    "width": 1080,
+    "height": 1350,
+    "posted": "2026-12-11",
+    "model": "GPT-6.3 Astra",
+    "categories": [
+      "shapes"
+    ],
+    "stack": null,
+    "effort": null,
+    "iterations": null,
+    "prompt": "what's genuinely a unique way to flex this model",
     "skill_url": null
   },
   {
